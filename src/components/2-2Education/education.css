@@ -1,0 +1,46 @@
+section.flex{
+    margin-top: 60px;
+    gap: 16px;
+   align-items: start;
+   margin-bottom: 60px;
+
+}
+
+section.flex .right-section{
+    flex-grow: 1;
+    margin-left: 50px;
+}
+
+ .left-section img{
+  width: 340px;      
+  height: auto;     
+  border-radius: 10px; 
+  margin-top: 30px;
+  margin-right: 80px;
+}
+section.flex .left-section{
+    padding-left: 50px;
+}
+
+.right-section h2{
+
+    margin-top: 10px;
+    margin-bottom: 60px;
+}
+
+.right-section p.sub-title{
+    color: var(--subtitle);
+    margin-bottom: 40px;
+}
+
+.right-section p{
+    color: var(--subtitle);
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+.right-section .year{
+    color: var(--title);
+    font-weight: bold;
+
+}

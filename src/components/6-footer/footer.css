@@ -1,0 +1,72 @@
+section.contact .icon-envelope{
+    color: var(--subtitle);
+    margin-right: 1rem;
+    font-size: 1.8rem;
+
+}
+
+section.contact .title{
+    color: var(--title);
+    margin-bottom: 2rem;
+    margin-left: auto;
+    /*line-height: 1.6rem;  distance entre les lignes*/
+}
+
+section.contact label{
+    color: var(--subtitle);
+
+}
+section.contact #email, section.contact #name, section.contact #message{
+    all: unset;
+    background-color: rgba(6, 63, 70, 0.15);
+    border: 1px solid rgb(63 63 70);
+    width: 20rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    margin-left: 1rem;
+    transition: 0.3s;
+    
+}
+
+section.contact #email:focus, section.contact #name:focus, section.contact #message:focus{
+    border: 1px solid var(--blue);
+}
+
+section.contact #email:hover, section.contact #name:hover, section.contact #message:hover{
+    border: 1px solid var(--blue);
+}
+
+section.contact #message{
+    min-height: 9rem;
+    resize: vertical;
+}
+
+section.contact .submit{
+     background-color: rgba(36, 37, 46, 1);
+    padding: 0.75rem 2rem;
+    text-align: center;
+    font-size: 1.05rem;
+    text-transform: capitalize;
+    border-radius: 5px;
+    margin-top: 1.8rem;
+    border: 1px solid rgb(63 63 70);
+    
+}
+
+section.contact .submit:hover{
+    scale: 0.97;
+
+}
+
+section.contact .annimation img{
+    width: 280px;
+    margin-left: 200px;
+}
+
+section.contact{
+    margin-left: 90px;
+}
+
+
+
+

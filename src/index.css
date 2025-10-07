@@ -1,0 +1,96 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html{
+  font-family: "Roboto", sans-serif;
+  letter-spacing: 0.1px;
+  scroll-behavior: smooth;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+
+:root{
+  --primary: #000;
+  --secondary: #111112;
+  --border:#18181b;
+
+  --title: rgb(244 244 245);
+  --subtitle: rgb(161 161 170);
+
+  --bgHeader: #1c1c20;
+
+  --blue: #F04770;
+
+  --icon-hover : #d4d4d8; 
+}
+
+body{
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.container{
+  border: 2px solid var(--border);
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: var(--secondary);
+  padding-left: 20px;
+}
+
+.divider{
+  border-bottom: 1px solid var(--border);
+  padding-top: 22px;
+}
+
+.icon-keyboard_arrow_up{
+  background-color: #000;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  position: fixed;
+  bottom: 2rem;
+  right: 3%;
+  text-align: center;
+  border: 1px solid var(--blue);
+  font-size: 2.3rem;
+  color: #F04770;
+}
+
+li{
+  list-style: none;
+}
+
+a{
+  text-decoration: none;
+  color: initial;
+  transition: 0.2s;
+
+}
+
+.flex{
+  display: flex;
+  align-items: center;
+}
+
+.border{
+  border: 2px solid red;
+}
+
+button {
+  /*ce code annule tous les decorations precedentes */
+  all: unset;
+  
+}
+
+button:hover{
+  cursor: pointer;
+}
+button:active{
+  scale: 0.9;
+}

@@ -1,0 +1,122 @@
+
+
+section.hero{
+    margin-top: 4rem;
+    margin-left: 3rem;
+    margin-right: 3rem;
+}
+
+section.hero .left-section{
+    
+    padding-right: 80px;
+    padding-top: 70px;
+   
+}
+
+section.hero .left-section a button{
+    background-color: hsl(234, 12%, 16%);
+    width: 11rem;
+    padding: 0.75rem 0;
+    text-align: center;
+    font-size: 1rem;
+    text-transform: capitalize;
+    opacity: 1;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 2px solid #F04770;
+    color: aliceblue;
+}
+
+section.hero .left-section button:hover{
+    opacity: 1;
+    transition: 0.3s;
+    scale: 1.03;
+    transition: 0.3s;
+}
+
+section.hero h1{
+    font-size: 2.5rem;
+    font-family: Georgia, serif;
+    line-height: 3.3rem;
+     margin: 24px 0;
+}
+
+
+section.hero .title {
+  color: #F04770;
+  font-family: Georgia, serif;
+  text-shadow:
+    0 0 6px rgba(240, 71, 112, 0.6),
+    0 0 12px rgba(240, 71, 112, 0.4);
+  
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid #F04770;
+  display: inline-block;
+  vertical-align: bottom; /* garde le texte aligné avec le h1 */
+  width: 0;
+  
+  animation: typing 3s steps(20, end) forwards, blink 0.8s step-end infinite;
+}
+
+/* Animation d’écriture */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 430px; } /* ajuste selon la longueur du nom */
+}
+
+/* Animation du curseur clignotant */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+
+
+section.hero p.title2{
+    font-size: 1.5rem;
+    font-family: Georgia, serif;
+    line-height: 3.3rem;
+    margin : 14px 0;
+    color: var(--title);
+
+}
+
+
+
+section.hero .icons{
+    font-size: 1.9rem;
+    gap: 1.5rem;
+    color: var(--subtitle);
+    margin-top: 50px;
+    margin-left: 3px;
+    
+}
+
+section.hero .icons .icon{
+  color: var(--subtitle);
+}
+
+section.hero .icon:hover{
+    font-size: 1.9rem;
+    transition: .3s;
+    cursor: pointer;
+    color: var(--icon-hover);
+}
+
+
+
+
+
+.image-section img {
+  width: 440px;      
+  height: auto;    
+  border-radius: 10px; 
+  
+}
+
+.image-section{
+
+    margin-right: 30px;
+    margin-top: 60px;  
+    
+}
