@@ -16,7 +16,7 @@ export default function Hero() {
           <h1 >Hi, I'm <span className='title'>Khadija AMECHATE</span></h1>
           <p className='title2 '>Engineering Student in Computer Engineering, Cybersecurity and Digital Trust</p>
         </div>
-        <a href="https://drive.google.com/file/d/1mTwC2mW1bmgBIygq9IrMNpxa2llClQsW/view?usp=sharing"><button> Download cv</button></a>
+        <a href="https://drive.google.com/file/d/12ncjYZ1dkA1jJubndXbwHpDpQnUp2Nn4/view?usp=sharing"><button> Download cv</button></a>
         
 
         <div className='icons flex'>
